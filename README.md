@@ -6,6 +6,7 @@ The system supports full CRUD operations, real-time statistics, data filtering, 
 
 ---
 
+
 ## 📘 Course Information
 
 - **Course:** Software Engineering Concepts
@@ -13,6 +14,10 @@ The system supports full CRUD operations, real-time statistics, data filtering, 
 - **Topic:** MVC Design Pattern
 - **Student Learning Time:** 12 hours
 
+---
+---
+🔗 Repository
+GitHub: https://github.com/sithaZ/HuothSitha-SEC-MVC.git
 ---
 
 ## ✨ Features
